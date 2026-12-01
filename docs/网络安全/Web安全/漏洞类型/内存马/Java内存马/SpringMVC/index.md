@@ -4,6 +4,7 @@ category:
   - Web安全
   - Java
 tags:
+  - Web安全
   - 内存马
   - SpringMVC
 excerpt: SpringMVC 内存马的实现原理，涵盖基础概念、环境配置与动态注册 Controller 的完整实践。

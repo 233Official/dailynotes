@@ -4,6 +4,7 @@ category:
   - Web安全
   - Java
 tags:
+  - Web安全
   - 内存马
 excerpt: java-memshell-generator 工具的使用指南，一款支持自定义的 Java 内存马生成工具。
 ---

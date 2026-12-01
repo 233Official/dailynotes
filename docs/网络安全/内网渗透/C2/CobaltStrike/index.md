@@ -3,6 +3,7 @@ category:
   - 网络安全
   - 内网渗透
 tags:
+  - 内网渗透
   - C2
   - CobaltStrike
 excerpt: Cobalt Strike 团队服务器（teamserver）启动问题排查，记录 JDK 版本导致的内存分配失败错误的解决方案。

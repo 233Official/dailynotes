@@ -346,4 +346,5 @@ export const Navbar = navbar([
   // bot, // Bot
   // CS, // 计算机科学
   AI, // 学习路线
+  { text: "技术栈", link: "/about/stack.md" },
 ]);

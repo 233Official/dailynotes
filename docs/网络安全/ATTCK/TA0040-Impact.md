@@ -4,6 +4,7 @@ category:
   - ATTCK
 tags:
   - 网络安全
+  - 端点安全
   - ATTCK
   - TA0040-Impact
 excerpt: ATT&CK Impact 战术：数据销毁、加密、篡改、拒绝服务等中断与破坏技术记录。

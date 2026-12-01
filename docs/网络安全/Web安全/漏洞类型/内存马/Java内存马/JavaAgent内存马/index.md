@@ -4,10 +4,10 @@ category:
   - Web安全
   - Java
 tags:
+  - Web安全
   - 内存马
   - JavaAgent
 excerpt: Java Agent 内存马融合了 Java Agent 技术与 内存马（Memory Shell） 技术，用于在目标 Java 应用中注入恶意逻辑，并常驻内存而不落地磁盘，从而躲避传统安全检测。
-
 ---
 # Java Agent 内存马
 

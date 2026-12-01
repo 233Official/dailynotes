@@ -3,6 +3,7 @@ category:
   - 网络安全
   - Web安全
 tags:
+  - Web安全
   - BurpSuite
   - 渗透测试工具
 excerpt: Burp Suite 安装配置及 Proxy、Intruder、Repeater 等核心模块使用记录。

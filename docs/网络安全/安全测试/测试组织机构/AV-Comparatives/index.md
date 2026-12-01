@@ -4,6 +4,7 @@ category:
   - 安全测试
 tags:
   - 网络安全
+  - 端点安全
   - 安全测试
   - 测试组织机构
   - AV-Comparatives

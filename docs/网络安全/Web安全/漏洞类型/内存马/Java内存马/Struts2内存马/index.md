@@ -4,6 +4,7 @@ category:
   - Web安全
   - Java
 tags:
+  - Web安全
   - 内存马
   - Struts2
 excerpt: Struts2 内存马的利用思路，涵盖命令执行写 Webshell 及相关绕过技巧。

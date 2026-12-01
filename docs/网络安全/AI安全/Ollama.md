@@ -3,6 +3,7 @@ category:
   - 网络安全
   - AI安全
 tags:
+  - AI安全
   - Ollama
 excerpt: Ollama 本地大模型部署工具介绍及已知漏洞分析，涵盖 DoS、模型中毒等安全风险。
 categories:

@@ -4,6 +4,7 @@ category:
   - 信息收集
 tags:
   - 网络安全
+  - Web安全
   - 信息收集
   - 漏扫工具
   - nuclei

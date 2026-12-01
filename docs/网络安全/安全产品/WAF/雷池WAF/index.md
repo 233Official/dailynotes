@@ -3,6 +3,7 @@ category:
   - 网络安全
   - 安全产品
 tags:
+  - Web安全
   - WAF
 excerpt: 雷池 WAF 社区版的安装部署流程，涵盖 Docker Compose 编排、环境配置与启动步骤。
 ---

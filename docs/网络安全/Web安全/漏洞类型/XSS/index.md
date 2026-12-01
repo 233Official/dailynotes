@@ -3,6 +3,7 @@ category:
   - 网络安全
   - Web安全
 tags:
+  - Web安全
   - Web漏洞
   - XSS
 excerpt: XSS 跨站脚本漏洞的原理、常见类型（存储型/反射型/DOM 型）及其在 OWASP Top 10 中的危害分析。

@@ -3,6 +3,7 @@ category:
   - 网络安全
   - Web安全
 tags:
+  - Web安全
   - 组件漏洞
   - Shiro
 excerpt: Apache Shiro 安全框架的漏洞利用资源汇总，包含反序列化检测工具与漏洞分析文章。

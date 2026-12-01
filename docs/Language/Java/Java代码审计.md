@@ -3,6 +3,7 @@ category:
   - Language
   - Java
 tags:
+  - 代码审计
   - Java
   - Java代码审计
 excerpt: Java 代码审计入门，重点介绍 IDEA 本地调试与远程调试技巧，适用于 Java 安全分析场景。

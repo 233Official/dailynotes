@@ -4,6 +4,7 @@ category:
   - ATTCK
 tags:
   - 网络安全
+  - 端点安全
   - ATTCK
   - TA0005-DefenseEvasion(下)
 excerpt: ATT&CK 防御规避（下）：云计算基础架构修改与注册表绕过技术及检测方案。

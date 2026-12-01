@@ -4,6 +4,7 @@ category:
   - Web安全
   - Java
 tags:
+  - Web安全
   - Struts2
 excerpt: Apache Struts2 MVC 框架介绍与历史版本漏洞汇总，涵盖框架基本原理、PoC 合集及利用记录。
 ---

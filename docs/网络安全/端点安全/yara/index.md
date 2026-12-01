@@ -5,7 +5,7 @@ category:
 tags:
   - 网络安全
   - 端点安全
-  - yara
+  - YARA
 excerpt: YARA 模式匹配工具的安装、规则编写与恶意软件识别入门。
 ---
 

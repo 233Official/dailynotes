@@ -4,6 +4,7 @@ category:
   - 端点安全
 tags:
   - 网络安全
+  - 权限提升
   - 端点安全
   - Windows
 excerpt: Windows 端点安全技术笔记，涵盖信息采集、计划任务、WMI 利用、域渗透等攻防技术。

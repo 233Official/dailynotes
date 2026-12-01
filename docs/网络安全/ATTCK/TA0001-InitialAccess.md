@@ -4,6 +4,7 @@ category:
   - ATTCK
 tags:
   - 网络安全
+  - 端点安全
   - ATTCK
   - TA0001-InitialAccess
 excerpt: MITRE ATT&CK TA0001 初始访问战术，涵盖入口向量、鱼叉式钓鱼与 Web 服务器漏洞利用。

@@ -3,6 +3,7 @@ category:
   - 网络安全
   - Web安全
 tags:
+  - Web安全
   - 指南
   - 教程
 excerpt: Web 漏洞 Python 复现脚本编写指南：从 Burp 抓包到 curl 转代码与暴力破解实现。

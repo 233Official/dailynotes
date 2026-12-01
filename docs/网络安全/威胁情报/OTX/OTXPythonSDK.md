@@ -3,6 +3,7 @@ category:
   - 网络安全
   - 威胁情报
 tags:
+  - 威胁情报
   - OTX
   - Python
 excerpt: OTX Python SDK 的安装配置与基本用法，用于从 AlienVault OTX 平台自动获取威胁情报指标。
