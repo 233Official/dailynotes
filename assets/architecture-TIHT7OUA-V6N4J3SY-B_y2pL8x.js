@@ -1,0 +1,1 @@
+import"./chunk-L5GCOVLC-B-KhJPfY.js";import{t as e}from"./chunk-OIYT25JQ-HB-fBX1_.js";export{e as createArchitectureServices};
